@@ -1,11 +1,22 @@
-// service-worker.js — gerado pelo Mini SK em 05/12/2026, 17:32:18
+// service-worker.js — gerado pelo Mini SK em 05/12/2026, 17:42:12
 // Não precisa mexer: ele guarda sozinho o que o app usa.
 const PREFIXO = 'sk-laboratorio-html-1-';
-const CACHE = PREFIXO + 'mxavcgfu';
+const CACHE = PREFIXO + 'mxavp6w3';
 // Lista feita automaticamente (para funcionar sem internet logo após instalar)
 const GUARDAR = [
   "./",
+  "./android/app/build.gradle",
+  "./android/app/src/main/AndroidManifest.xml",
+  "./android/app/src/main/assets/__ponte.js",
+  "./android/app/src/main/java/app/minisk/shell/MainActivity.java",
+  "./android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+  "./android/app/src/main/res/xml/rede.xml",
+  "./android/build.gradle",
+  "./android/gradle.properties",
+  "./android/settings.gradle",
+  "./apk.config.json",
   "./css/app.css",
+  "./electron/main.cjs",
   "./favicon.ico",
   "./ferramentas/laboratorio-visual.html",
   "./hub.html",
@@ -38,8 +49,10 @@ const GUARDAR = [
   "./js/07-procurar.js",
   "./js/99-app.js",
   "./js/lib/jszip.min.js",
+  "./laboratorio-html _1_-UNICO.html",
   "./LEIA-ME.md",
   "./manifest.json",
+  "./package.json",
   "./PLANO.md",
   "./RECEITA.md",
   "./sw.js"

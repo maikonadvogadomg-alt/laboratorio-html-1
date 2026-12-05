@@ -93,6 +93,10 @@
   ],
   "shortcuts": [
     {
+      "name": "🎯 Tocar e mudar",
+      "url": "ferramentas/laboratorio-visual.html"
+    },
+    {
       "name": "🧪 Laboratório HTML",
       "url": "index.html"
     }

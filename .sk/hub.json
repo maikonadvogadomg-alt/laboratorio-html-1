@@ -6,7 +6,7 @@
       "path": "ferramentas/laboratorio-visual.html",
       "nome": "🎯 Tocar e mudar",
       "desc": "",
-      "on": false,
+      "on": true,
       "icone": ""
     },
     {
