@@ -1,0 +1,24 @@
+{
+  "titulo": "laboratorio-html (1)",
+  "arquivo": "hub.html",
+  "itens": [
+    {
+      "path": "ferramentas/laboratorio-visual.html",
+      "nome": "🎯 Tocar e mudar",
+      "desc": "",
+      "on": false,
+      "icone": ""
+    },
+    {
+      "path": "index.html",
+      "nome": "🧪 Laboratório HTML",
+      "desc": "",
+      "on": true,
+      "icone": "icons/icon.svg"
+    }
+  ],
+  "sub": "",
+  "logo": "",
+  "tema": "dourado",
+  "links": []
+}
